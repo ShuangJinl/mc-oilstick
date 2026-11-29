@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["  X", " X ", "S  "],
+  "key": {
+    "X": { "item": "minecraft:diamond" },
+    "S": { "item": "minecraft:stick" }
+  },
+  "result": { "id": "oilstick:diamond_bat", "count": 1 }
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "oilstick",
+  "version": "${version}",
+  "name": "Oil Stick",
+  "description": "炸油条：分级棒球棒，命中后夸张竖直击飞，水平击退保持原版量级。",
+  "authors": ["饕餮"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.oilstick.OilStickMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "1.21",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
